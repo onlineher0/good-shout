@@ -10,7 +10,8 @@
   "homepage": "https://good-shout-alpha.vercel.app",
   "privacyPolicyUrl": "https://good-shout-alpha.vercel.app/privacy",
   "repository": "https://github.com/onlineher0/good-shout",
-  "bugs": "https://github.com/onlineher0/good-shout/issues",
+  "documentationUrl": "https://github.com/onlineher0/good-shout#readme",
+  "supportUrl": "https://github.com/onlineher0/good-shout/issues",
   "license": "LicenseRef-Proprietary",
   "keywords": [
     "gifts",
