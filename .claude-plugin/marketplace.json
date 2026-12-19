@@ -1,0 +1,17 @@
+{
+  "name": "good-shout",
+  "owner": {
+    "name": "Mersudin Forbes",
+    "url": "https://good-shout-alpha.vercel.app"
+  },
+  "metadata": {
+    "description": "Good Shout finds gift ideas from UK retailers for anyone, any occasion and any budget, and compares products side by side."
+  },
+  "plugins": [
+    {
+      "name": "good-shout",
+      "source": "./",
+      "description": "Good Shout finds gift ideas from UK retailers for anyone, any occasion and any budget, and compares products side by side."
+    }
+  ]
+}
