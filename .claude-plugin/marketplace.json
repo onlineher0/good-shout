@@ -5,13 +5,13 @@
     "url": "https://good-shout-alpha.vercel.app"
   },
   "metadata": {
-    "description": "Good Shout finds gift ideas from UK retailers for anyone, any occasion and any budget, and compares products side by side."
+    "description": "Good Shout finds gift ideas from UK retailers for anyone, any occasion and any budget, and compares products side by side. We earn a commission on some links."
   },
   "plugins": [
     {
       "name": "good-shout",
       "source": "./",
-      "description": "Good Shout finds gift ideas from UK retailers for anyone, any occasion and any budget, and compares products side by side."
+      "description": "Good Shout finds gift ideas from UK retailers for anyone, any occasion and any budget, and compares products side by side. We earn a commission on some links."
     }
   ]
 }

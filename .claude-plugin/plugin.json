@@ -2,13 +2,15 @@
   "name": "good-shout",
   "displayName": "Good Shout",
   "version": "0.2.0",
-  "description": "Good Shout finds gift ideas from UK retailers for anyone, any occasion and any budget, and compares products side by side.",
+  "description": "Good Shout finds gift ideas from UK retailers for anyone, any occasion and any budget, and compares products side by side. We earn a commission on some links.",
   "author": {
     "name": "Mersudin Forbes",
     "url": "https://good-shout-alpha.vercel.app"
   },
   "homepage": "https://good-shout-alpha.vercel.app",
   "privacyPolicyUrl": "https://good-shout-alpha.vercel.app/privacy",
+  "repository": "https://github.com/onlineher0/good-shout",
+  "bugs": "https://github.com/onlineher0/good-shout/issues",
   "license": "LicenseRef-Proprietary",
   "keywords": [
     "gifts",
