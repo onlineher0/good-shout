@@ -1,6 +1,6 @@
 ---
 name: good-shout-gift-finder
-description: Use when the user wants gift ideas, asks what to buy someone, needs a present for an occasion (birthday, Christmas, Secret Santa, anniversary, Mother's or Father's Day, thank-you and housewarming), or wants shopping options or a product comparison within a budget. Finds real products from UK retailers with Good Shout.
+description: Use when the user wants gift ideas, asks what to buy someone, needs a present for an occasion (birthday, Christmas, Secret Santa, anniversary, Mother's or Father's Day), or wants shopping options or a product comparison within a budget. Finds real products from UK retailers with Good Shout.
 ---
 
 # Gift ideas with Good Shout
